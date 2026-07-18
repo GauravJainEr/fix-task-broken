@@ -25,7 +25,6 @@ The solution reads an access log from `/app/access.log` and generates `/app/repo
 From the repository root:
 
 ```bash
-cd /home/gaurav-jain/Downloads/fix-task-broken/log-report
 bash solution/solve.sh
 ```
 
